@@ -13,22 +13,20 @@ vehicle types, makes, and time periods.
 ---
 
 ## Project Structure
-MotorVehicleThefts/
-├── data/                           # Raw CSV files
-├── screenshots/                    # Query result screenshots
-│   ├── 01_eda_queries/
-│   ├── 02_window_functions/
-│   └── 03_views_and_procedures/
-└── MotorVehicleThefts_queries.sql  # All SQL queries
+MotorVehicleThefts / 
+
+data [Raw CSV files]
+screenshots[01_eda_queries, 02_window_functions, 03_views_and_procedures]#QueryResulScreenshots
+
+MotorVehicleThefts_queries.sql [All SQL queries]
 
 ---
 
 ## Dataset
-| Table | Rows | Description |
 
-| stolen_vehicles | 4,553 | Core theft records |
-| locations | 16 | NZ regions and population |
-| make_details | 138 | Vehicle make and type |
+| stolen_vehicles 
+| locations 
+| make_details 
 
 ---
 
